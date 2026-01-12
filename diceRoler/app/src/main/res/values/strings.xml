@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">diceRoler</string>
+    <string name="buton_text">Roll</string>
+    <string name="lucky_roll">Lucky Roll</string>
+</resources>
